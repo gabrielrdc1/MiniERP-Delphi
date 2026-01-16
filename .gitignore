@@ -1,0 +1,18 @@
+__history/
+*.dcu
+*.ddp
+*.dsk
+*.identcache
+*.local
+*.tvsconfig
+*.stat
+*.rsm
+*.map
+*.o
+*.ppu
+*.obj
+
+Win32/
+Win64/
+
+# *.exe
