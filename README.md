@@ -1,5 +1,8 @@
 # Mini ERP - Gestão Profissional (Delphi VCL)
 
+<img width="920" height="590" alt="image" src="https://github.com/user-attachments/assets/9cb11e8e-e481-415c-a578-d5852c48d00e" />
+
+
 Trata-se de um sistema de cadastro de produtos completo (CRUD), focado em boas práticas de programação, organização de código e experiência do usuário (UX).
 
 ## 🚀 Funcionalidades
