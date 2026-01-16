@@ -20,6 +20,14 @@ Trata-se de um sistema de cadastro de produtos completo (CRUD), focado em boas p
     * Validações de campos obrigatórios e numéricos.
     * Transações em banco de dados (Commit/Rollback) para integridade dos dados.
 
+### 📸 Visualização do Cadastro
+
+Aqui podemos ver o feedback visual implementado para diferenciar os estados da tela:
+
+| Novo Cadastro (Modo Inclusão) | Editando Produto (Modo Alteração) |
+| :---: | :---: |
+| <img width="919" height="590" alt="image" src="https://github.com/user-attachments/assets/3e439644-a863-40a7-92a5-bd7214c97946" /> | <img width="920" height="591" alt="image" src="https://github.com/user-attachments/assets/2e633fe6-1e39-428b-ae76-b54a8aca9688" /> |
+
 ## 🛠️ Tecnologias Utilizadas
 
 * **Linguagem:** Delphi (Object Pascal)
